@@ -1,0 +1,2 @@
+Welcome to the Miracle wiki!
+Miracle is a VPNaaS solution that leverages the power of software defined networking (SDN) to create an overlay network for maintaining and optimizing IPSec issues such as tunnel endpoint placements and load balancing.
